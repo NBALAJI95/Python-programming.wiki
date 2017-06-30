@@ -12,5 +12,7 @@ I.Create a function to ask for coordinates from each of the player 1 turn byturn
 
 II.Once user enter the row and col check for whether the cell in the game is already utilized or not. If yes then ask the user again else fill the cell with the respective player sign.
 
-III.Check whether all the cells are utilized by players or not. Stop the process when all cells are full.IV.Print the game board after each move
+III.Check whether all the cells are utilized by players or not. Stop the process when all cells are full.
+
+IV.Print the game board after each move
 ![task-3](https://github.com/NBALAJI95/Python-programming/blob/master/Assignments/Week%20-%203/Documentation/Task-3.png)
