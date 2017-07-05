@@ -18,4 +18,5 @@ Write a function to replace dictionary values with their sum.Use a list which co
 Write a Python program to get a comma separated sequence of words then the output should be sorted in comma separated manner.
 ![q-c](https://github.com/NBALAJI95/Python-programming/blob/master/Assignments/Week%20-%204/Documentation/Q3.png)
 # Question d
+Write a Python program to create a symmetric difference.
 ![q-4](https://github.com/NBALAJI95/Python-programming/blob/master/Assignments/Week%20-%204/Documentation/Q4.png)
